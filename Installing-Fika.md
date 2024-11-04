@@ -7,6 +7,8 @@ This means that you must be able to start a game in SPT without any issues, and 
 - You must have an up-to-date and working installation of [SPT](https://sp-tarkov.com/#download). See above for details.
 - Download Fika-Plugin here
 - Download Fika-Server here
+- Identify your SPT installation folder. This will be referred as SPT folder in this documentation.
 
 # Installation
-- Extract "Fika-Plugin" to your EFT+SPT 
+- Extract "Fika-Plugin" to your SPT folder
+- Extract "Fika-Server" to your SPT folder
