@@ -1,7 +1,10 @@
 # Introduction
-Project Fika is an open-source project dedicated to make coop in Escape From Tarkov with your friends a reality.
+Project Fika is a project dedicated to play coop multiplayer with your friends in [Escape From Tarkov](https://escapefromtarkov.com).
 
-You can host your own raid or join your friend's raid for a shared raid experience against bots.
+## What can Fika do?
+- You can host your own raid and invite your friends (or play solo)
+- You can join someone else's raid using the raid browser
+- Use client/server mods from SPT (some mods are not compatible)
 
 The backend infrastructure (profiles, inventory, quests, etc.) is handled by the amazing Escape From Tarkov backend server emulator [Single Player Tarkov (SPT)](https://sp-tarkov.com).
 
