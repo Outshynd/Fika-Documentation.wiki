@@ -4,7 +4,7 @@
 This means that you must be able to start a game in SPT without any issues, and you should not be running any mods before installing Fika. Please ensure this is the case before continuing with the next steps.
 
 # Prerequisites
-- You must have an up-to-date and working installation of [SPT](https://sp-tarkov.com/#download).
+- You must have an up-to-date and working installation of [SPT](https://sp-tarkov.com/#download). See above for details.
 - Download Fika-Plugin here
 - Download Fika-Server here
 
