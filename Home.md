@@ -12,6 +12,7 @@ The backend infrastructure (profiles, inventory, quests, etc.) is handled by the
 
 ## License
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" alt="cc by-nc-sa" width="196" height="62" style="float:right">
+
 This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en).
 - You may only share/create derivatives of Fika as long as proper credits are given and it is not used for commercial purposes.
 - You may not monetize your server in terms of payments or donations.
