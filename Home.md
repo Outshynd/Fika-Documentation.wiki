@@ -10,13 +10,13 @@ The backend infrastructure (characters, inventory, quests, trading, etc.) is han
 
 ## What can Fika do?
 - Host your own raid and invite your friends (or play solo)
-- Join someone else's raid using the raid browser
+- Join someone else's raid
 - Retain character, quest and inventory progression
 - Use client/server mods from [SPT](https://hub.sp-tarkov.com/) (some mods are not compatible - see here for the list of incompatible mods)
 
 ## What can Fika NOT do?
 - Let you play Escape From Tarkov for free. You must purchase Escape From Tarkov [here](https://www.escapefromtarkov.com/preorder-page/) to use Fika
-- Use Fika 
+- Let you PVP against other players. Fika is a COOP mod. If you want to play PVP, just play Escape From Tarkov live.
 
 # Quick links
 - Getting started with Fika - Learn how to install Fika and play with your friends
