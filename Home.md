@@ -3,13 +3,18 @@ Project Fika is a project dedicated to play coop multiplayer with your friends i
 
 The backend infrastructure (characters, inventory, quests, trading, etc.) is handled by the amazing Escape From Tarkov backend server emulator [Single Player Tarkov (SPT)](https://sp-tarkov.com).
 
+## How does Fika work?
+- Fika is a combination of a BepInEx mod for Escape From Tarkov and a SPT plugin.
+- Fika uses SPT (with the Fika-Server plugin) as the backend server for matchmaking and other network-related operations.
+- Fika uses a very efficient P2P-UDP networking for in-game gameplay networking. While Fika is still in development, the general consensus is that network performance is better than Escape From Tarkov live (provided the host has proper networking capabilities).
+
 ## What can Fika do?
 - You can host your own raid and invite your friends (or play solo)
 - You can join someone else's raid using the raid browser
-- Use client/server mods from SPT (some mods are not compatible)
+- Use client/server mods from [SPT](https://hub.sp-tarkov.com/) (some mods are not compatible - see here for the list of incompatible mods)
 
 ## What can Fika NOT do?
-- Let you play Escape From Tarkov for free. You must purchase Escape From Tarkov [here](https://www.escapefromtarkov.com/preorder-page/) to use Fika.
+- Let you play Escape From Tarkov for free. You must purchase Escape From Tarkov [here](https://www.escapefromtarkov.com/preorder-page/) to use Fika
 - Use
 
 # Quick links
