@@ -1,5 +1,5 @@
 # Introduction
-Project Fika is an open-source project dedicated to make coop with your friends in Escape From Tarkov a possibility. 
+Project Fika is an open-source project dedicated to make coop in Escape From Tarkov a possibility.
 
 You can host your own raid or join your friend's raid for a shared raid experience against bots.
 
