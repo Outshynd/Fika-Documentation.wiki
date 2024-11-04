@@ -9,13 +9,14 @@ The backend infrastructure (characters, inventory, quests, trading, etc.) is han
 - Fika uses a very efficient P2P-UDP networking for in-game gameplay networking. While Fika is still in development, the general consensus is that network performance is better than Escape From Tarkov live (provided the host has proper networking capabilities).
 
 ## What can Fika do?
-- You can host your own raid and invite your friends (or play solo)
-- You can join someone else's raid using the raid browser
+- Host your own raid and invite your friends (or play solo)
+- Join someone else's raid using the raid browser
+- Retain character, quest and inventory progression
 - Use client/server mods from [SPT](https://hub.sp-tarkov.com/) (some mods are not compatible - see here for the list of incompatible mods)
 
 ## What can Fika NOT do?
 - Let you play Escape From Tarkov for free. You must purchase Escape From Tarkov [here](https://www.escapefromtarkov.com/preorder-page/) to use Fika
-- Use
+- Use Fika 
 
 # Quick links
 - Getting started with Fika - Learn how to install Fika and play with your friends
