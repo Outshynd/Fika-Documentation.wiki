@@ -11,6 +11,7 @@ The backend infrastructure (characters, inventory, quests, trading, etc.) is han
 ## What can Fika do?
 - Host your own raid and invite your friends (or play solo)
 - Join someone else's raid
+- Play together against bots
 - Retain character, quest and inventory progression
 - Use client/server mods from [SPT](https://hub.sp-tarkov.com/) (some mods are not compatible - see here for the list of incompatible mods)
 
