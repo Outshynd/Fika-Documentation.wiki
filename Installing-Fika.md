@@ -9,7 +9,11 @@ This means that you must be able to start a game in SPT without any issues, and 
 - Download Fika-Plugin [here](https://github.com/project-fika/Fika-Plugin/releases/latest)
 - Download Fika-Server [here](https://github.com/project-fika/Fika-Server/releases/latest)
 
-
 # Installation
 - Extract "Fika-Plugin" to your SPT folder
 - Extract "Fika-Server" to your SPT folder
+- Start "SPT.Server"
+- You should see: "Mod: server version: <Fika version> by: Fika loaded". If not, see the Troubleshooting section
+- Start "SPT.Launcher, log in to your account and start the game
+- You should get a Fika disclaimer when entering the menu and see the Fika watermark at the bottom left corner. If not, see the Troubleshooting section
+- You may now close the game and proceed to the Fika configuration section
