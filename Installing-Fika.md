@@ -5,10 +5,9 @@ This means that you must be able to start a game in SPT without any issues, and 
 
 # Prerequisites
 - You must have an up-to-date and working installation of SPT. Bleeding edge versions of SPT are *NOT* supported.
-- Download Fika-Plugin here
-- Download Fika-Server here
 - Identify your SPT installation folder. This will be referred as SPT folder in this documentation.
-
+- Download Fika-Plugin [here](https://github.com/project-fika/Fika-Plugin/releases/latest)
+- Download Fika-Server [here](https://github.com/project-fika/Fika-Server/releases/latest)
 
 
 # Installation
