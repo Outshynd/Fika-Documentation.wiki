@@ -18,6 +18,7 @@ The backend infrastructure (characters, inventory, quests, trading, etc.) is han
 ## What can Fika NOT do?
 - Play Escape From Tarkov for free. You must purchase Escape From Tarkov [here](https://www.escapefromtarkov.com/preorder-page/) to use Fika
 - PVP against other players. Fika is a COOP mod. If you want to play PVP, just play Escape From Tarkov live.
+- Provide a master server for matchmaking. Fika is not a matchmaking service; you can only join raids that are hosted by the players connected to the dedicated server.
 
 # Quick links
 - Getting started with Fika - Learn how to install Fika and play with your friends
