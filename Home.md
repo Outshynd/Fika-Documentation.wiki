@@ -1,7 +1,9 @@
 <img src="https://github.com/user-attachments/assets/51cb44e0-b16f-4e5a-ab7f-c70514fe75f7" width="600">
 
 # Introduction
-Project Fika is an unofficial SPT mod designed to enable co-op multiplayer gameplay with your friends in Escape from Tarkov. You can progress through quests, share items, and fight AI bots (PMCs, SCAVs, and Bosses) together. The backend infrastructure (characters, inventory, quests, trading, etc.) is handled by the Escape From Tarkov backend server emulator [Single Player Tarkov (SPT)](https://sp-tarkov.com).
+Project Fika is an unofficial SPT mod designed to enable co-op multiplayer gameplay with your friends in Escape from Tarkov. You can progress through quests, share items, and fight AI bots (PMCs, SCAVs, and Bosses) together. 
+
+The backend infrastructure (characters, inventory, quests, trading, etc.) is handled by the Escape From Tarkov backend server emulator [Single Player Tarkov (SPT)](https://sp-tarkov.com).
 
 Project Fika is **NOT** an official SPT mod. Do not contact the SPT team for Fika-related support inquiries.
 
