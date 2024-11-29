@@ -1,8 +1,9 @@
 .Home
 [%collapsible]
 ====
-. link:#introduction[Introduction]
-. link:./#quick-links[Quick links]
+. link:../#introduction[Introduction]
+. link:../#quick-links[Quick links]
+. link:../#license[License]
 ====
 .Main 2
 [%collapsible]
