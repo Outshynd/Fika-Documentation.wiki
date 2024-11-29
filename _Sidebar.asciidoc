@@ -8,8 +8,8 @@
 .General information
 [%collapsible]
 ====
-. link:../General-information#how-does-fika-work[How does Fika work?]
-. link:../General-information#specifications[Specifications]
-. link:../General-information#main-features[Main features]
-. link:../General-information#other-features[Other-features]
+. link:../wiki/General-information#how-does-fika-work[How does Fika work?]
+. link:../wiki/General-information#specifications[Specifications]
+. link:../wiki/General-information#main-features[Main features]
+. link:../wiki/General-information#other-features[Other-features]
 ====
