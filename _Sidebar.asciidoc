@@ -1,8 +1,8 @@
-.Main 1
+.Home
 [%collapsible]
 ====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
+. link:#introduction[Introduction]
+. link:./#quick-links[Quick links]
 ====
 .Main 2
 [%collapsible]
