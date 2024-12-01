@@ -11,7 +11,7 @@ Project Fika is an unofficial SPT mod designed to enable co-op multiplayer gamep
 
 The backend infrastructure (characters, inventory, quests, trading, etc.) is handled by the Escape From Tarkov backend server emulator [Single Player Tarkov (SPT)](https://sp-tarkov.com).
 
-Project Fika is **NOT** an official SPT mod. Do not contact the SPT team for Fika-related support inquiries.
+Project Fika is **NOT** an official SPT mod. Do not contact the SPT team for support inquiries if you're using Fika.
 
 # Quick links
 - [Getting started with Fika](https://github.com/project-fika/Fika-Documentation/wiki/02.-Installing-Fika) - Learn how to install Fika and play with your friends
