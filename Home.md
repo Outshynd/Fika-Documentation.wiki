@@ -14,6 +14,7 @@ The backend infrastructure (characters, inventory, quests, trading, etc.) is han
 Project Fika is **NOT** an official SPT mod. Do not contact the SPT team for support inquiries if you're using Fika.
 
 # Quick links
+- [General Information](https://github.com/Outshynd/Fika-Documentation/wiki/01.-General-information) - Overview of features and requirements for Fika
 - [Getting started with Fika](https://github.com/project-fika/Fika-Documentation/wiki/02.-Installing-Fika) - Learn how to install Fika and play with your friends
 - [Github page](https://github.com/project-fika) - Contribute to Fika
 - [Fika Discord](https://discord.gg/project-fika) - Be part of the Fika community
